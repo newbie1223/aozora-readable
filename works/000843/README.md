@@ -1,0 +1,29 @@
+# 新生
+
+[島崎藤村](../../authors/000158/README.md)（著者）
+
+[トップへ](../../README.md)
+
+| 項目 | 内容 |
+| --- | --- |
+| 作品ID | 000843 |
+| 読み | しんせい |
+| 初出 | 「東京朝日新聞」1918（大正7）年5月1日～10月5日、1919（大正8）年8月5日～10月24日 |
+| 文字遣い | 新字新仮名 |
+| 分類 | NDC 913 |
+| 著作権 | なし（本文収録） |
+| 公開日 | 2000-03-23 |
+| 最終更新日 | 2016-05-23 |
+| 図書カード | https://www.aozora.gr.jp/cards/000158/card843.html |
+| 原文テキスト | [cards/000158/files/843_ruby_3554/843_ruby_3554.txt](https://github.com/aozorahack/aozorabunko_text/blob/master/cards/000158/files/843_ruby_3554/843_ruby_3554.txt) |
+| 底本 | 1983（昭和58）年2月15日第41刷 |
+| 入力者 | Ｈ・大野 |
+| 校正者 | かとうかおり |
+
+## 本文（Markdown）
+
+（本文は構築時に生成されます）
+
+## LaTeX
+
+- [main.tex](main.tex)（縦書き・文庫判。PDF化は Actions の pdf ワークフロー、または手元で `lualatex main.tex`）

@@ -1,0 +1,29 @@
+# グレゴール・メンデル
+
+[石原純](../../authors/001429/README.md)（著者）
+
+[トップへ](../../README.md)
+
+| 項目 | 内容 |
+| --- | --- |
+| 作品ID | 058046 |
+| 読み | グレゴール・メンデル |
+| 文字遣い | 新字新仮名 |
+| 分類 | NDC K289 |
+| 著作権 | なし（本文収録） |
+| 公開日 | 2018-07-20 |
+| 最終更新日 | 2018-06-27 |
+| 図書カード | https://www.aozora.gr.jp/cards/001429/card58046.html |
+| 原文テキスト | [cards/001429/files/58046_ruby_65173/58046_ruby_65173.txt](https://github.com/aozorahack/aozorabunko_text/blob/master/cards/001429/files/58046_ruby_65173/58046_ruby_65173.txt) |
+| 底本 | 1942（昭和17）年10月10日 |
+| 校正に使用した版 | 1942（昭和17）年10月10日 |
+| 入力者 | 高瀬竜一 |
+| 校正者 | sogo |
+
+## 本文（Markdown）
+
+（本文は構築時に生成されます）
+
+## LaTeX
+
+- [main.tex](main.tex)（縦書き・文庫判。PDF化は Actions の pdf ワークフロー、または手元で `lualatex main.tex`）

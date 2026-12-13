@@ -1,0 +1,29 @@
+# 日本脱出記
+
+[大杉栄](../../authors/000169/README.md)（著者）
+
+[トップへ](../../README.md)
+
+| 項目 | 内容 |
+| --- | --- |
+| 作品ID | 002582 |
+| 読み | にほんだっしゅつき |
+| 文字遣い | 新字新仮名 |
+| 分類 | NDC 289 915 |
+| 著作権 | なし（本文収録） |
+| 公開日 | 2001-11-27 |
+| 最終更新日 | 2014-09-17 |
+| 図書カード | https://www.aozora.gr.jp/cards/000169/card2582.html |
+| 原文テキスト | [cards/000169/files/2582_ruby_20704/2582_ruby_20704.txt](https://github.com/aozorahack/aozorabunko_text/blob/master/cards/000169/files/2582_ruby_20704/2582_ruby_20704.txt) |
+| 底本 | 1965（昭和40）年1月31日 |
+| 校正に使用した版 | 1965（昭和40）年1月31日 |
+| 入力者 | 山根鋭二、kompass |
+| 校正者 | 小林繁雄、浜野智 |
+
+## 本文（Markdown）
+
+（本文は構築時に生成されます）
+
+## LaTeX
+
+- [main.tex](main.tex)（縦書き・文庫判。PDF化は Actions の pdf ワークフロー、または手元で `lualatex main.tex`）

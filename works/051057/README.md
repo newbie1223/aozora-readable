@@ -1,0 +1,29 @@
+# 人の身の上
+
+[小川未明](../../authors/001475/README.md)（著者）
+
+[トップへ](../../README.md)
+
+| 項目 | 内容 |
+| --- | --- |
+| 作品ID | 051057 |
+| 読み | ひとのみのうえ |
+| 文字遣い | 新字新仮名 |
+| 分類 | NDC K913 |
+| 著作権 | なし（本文収録） |
+| 公開日 | 2019-03-30 |
+| 最終更新日 | 2019-02-22 |
+| 図書カード | https://www.aozora.gr.jp/cards/001475/card51057.html |
+| 原文テキスト | [cards/001475/files/51057_ruby_67412/51057_ruby_67412.txt](https://github.com/aozorahack/aozorabunko_text/blob/master/cards/001475/files/51057_ruby_67412/51057_ruby_67412.txt) |
+| 底本 | 1982（昭和57）年9月10日第7刷 |
+| 校正に使用した版 | 1982（昭和57）年9月10日第7刷 |
+| 入力者 | ぷろぼの青空工作員チーム入力班 |
+| 校正者 | 江村秀之 |
+
+## 本文（Markdown）
+
+（本文は構築時に生成されます）
+
+## LaTeX
+
+- [main.tex](main.tex)（縦書き・文庫判。PDF化は Actions の pdf ワークフロー、または手元で `lualatex main.tex`）

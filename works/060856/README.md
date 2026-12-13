@@ -1,0 +1,32 @@
+# ベルとドラゴン
+
+## ――経典外聖書――
+
+[作者不詳](../../authors/001529/README.md)（著者） / [村崎敏郎](../../authors/002084/README.md)（訳者）
+
+[トップへ](../../README.md)
+
+| 項目 | 内容 |
+| --- | --- |
+| 作品ID | 060856 |
+| 読み | ベルとドラゴン |
+| 原題 | BEL AND THE DRAGON |
+| 文字遣い | 新字新仮名 |
+| 分類 | NDC 193 |
+| 著作権 | なし（本文収録） |
+| 公開日 | 2022-03-19 |
+| 最終更新日 | 2022-02-25 |
+| 図書カード | https://www.aozora.gr.jp/cards/001529/card60856.html |
+| 原文テキスト | [cards/001529/files/60856_ruby_75137/60856_ruby_75137.txt](https://github.com/aozorahack/aozorabunko_text/blob/master/cards/001529/files/60856_ruby_75137/60856_ruby_75137.txt) |
+| 底本 | 1993（平成5）年9月15日3版 |
+| 校正に使用した版 | 1993（平成5）年9月15日3版 |
+| 入力者 | sogo |
+| 校正者 | かな　とよみ |
+
+## 本文（Markdown）
+
+（本文は構築時に生成されます）
+
+## LaTeX
+
+- [main.tex](main.tex)（縦書き・文庫判。PDF化は Actions の pdf ワークフロー、または手元で `lualatex main.tex`）

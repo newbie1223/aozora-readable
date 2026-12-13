@@ -1,0 +1,28 @@
+# 縁結び
+
+[泉鏡花](../../authors/000050/README.md)（著者）
+
+[トップへ](../../README.md)
+
+| 項目 | 内容 |
+| --- | --- |
+| 作品ID | 003664 |
+| 読み | えんむすび |
+| 文字遣い | 新字新仮名 |
+| 分類 | NDC 913 |
+| 著作権 | なし（本文収録） |
+| 公開日 | 2001-10-19 |
+| 最終更新日 | 2018-03-07 |
+| 図書カード | https://www.aozora.gr.jp/cards/000050/card3664.html |
+| 原文テキスト | [cards/000050/files/3664_ruby_20580/3664_ruby_20580.txt](https://github.com/aozorahack/aozorabunko_text/blob/master/cards/000050/files/3664_ruby_20580/3664_ruby_20580.txt) |
+| 底本 | 1995（平成7年）8月15日第2刷 |
+| 入力者 | 牡蠣右衛門 |
+| 校正者 | 門田裕志 |
+
+## 本文（Markdown）
+
+（本文は構築時に生成されます）
+
+## LaTeX
+
+- [main.tex](main.tex)（縦書き・文庫判。PDF化は Actions の pdf ワークフロー、または手元で `lualatex main.tex`）

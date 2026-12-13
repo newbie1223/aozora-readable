@@ -1,0 +1,28 @@
+# 病床生活からの一発見
+
+[萩原朔太郎](../../authors/000067/README.md)（著者）
+
+[トップへ](../../README.md)
+
+| 項目 | 内容 |
+| --- | --- |
+| 作品ID | 002519 |
+| 読み | びょうしょうせいかつからのいちはっけん |
+| 文字遣い | 新字旧仮名 |
+| 分類 | NDC 914 |
+| 著作権 | なし（本文収録） |
+| 公開日 | 2001-01-22 |
+| 最終更新日 | 2014-09-17 |
+| 図書カード | https://www.aozora.gr.jp/cards/000067/card2519.html |
+| 原文テキスト | [cards/000067/files/2519_txt/2519_txt.txt](https://github.com/aozorahack/aozorabunko_text/blob/master/cards/000067/files/2519_txt/2519_txt.txt) |
+| 底本 | 1996（平成8）年2月29日第16刷 |
+| 入力者 | 遠藤貴 |
+| 校正者 | 今井忠夫 |
+
+## 本文（Markdown）
+
+（本文は構築時に生成されます）
+
+## LaTeX
+
+- [main.tex](main.tex)（縦書き・文庫判。PDF化は Actions の pdf ワークフロー、または手元で `lualatex main.tex`）

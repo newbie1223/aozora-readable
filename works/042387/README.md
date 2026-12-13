@@ -1,0 +1,31 @@
+# 雪の女王
+
+## 七つのお話でできているおとぎ物語
+
+[アンデルセンハンス・クリスチャン](../../authors/000019/README.md)（著者） / [楠山正雄](../../authors/000329/README.md)（訳者）
+
+[トップへ](../../README.md)
+
+| 項目 | 内容 |
+| --- | --- |
+| 作品ID | 042387 |
+| 読み | ゆきのじょおう |
+| 原題 | SNEDRONNINGEN |
+| 文字遣い | 新字新仮名 |
+| 分類 | NDC K949 |
+| 著作権 | なし（本文収録） |
+| 公開日 | 2005-12-25 |
+| 最終更新日 | 2014-09-18 |
+| 図書カード | https://www.aozora.gr.jp/cards/000019/card42387.html |
+| 原文テキスト | [cards/000019/files/42387_ruby_20531/42387_ruby_20531.txt](https://github.com/aozorahack/aozorabunko_text/blob/master/cards/000019/files/42387_ruby_20531/42387_ruby_20531.txt) |
+| 底本 | 1955（昭和30）年7月15日初版 |
+| 入力者 | 大久保ゆう |
+| 校正者 | 鈴木厚司 |
+
+## 本文（Markdown）
+
+（本文は構築時に生成されます）
+
+## LaTeX
+
+- [main.tex](main.tex)（縦書き・文庫判。PDF化は Actions の pdf ワークフロー、または手元で `lualatex main.tex`）

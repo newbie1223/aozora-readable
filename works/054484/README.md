@@ -1,0 +1,30 @@
+# 機密の魅惑
+
+[大倉燁子](../../authors/001669/README.md)（著者）
+
+[トップへ](../../README.md)
+
+| 項目 | 内容 |
+| --- | --- |
+| 作品ID | 054484 |
+| 読み | きみつのみわく |
+| 初出 | 「踊る影絵」柳香書院、1935（昭和10）年2月 |
+| 文字遣い | 新字新仮名 |
+| 分類 | NDC 913 |
+| 著作権 | なし（本文収録） |
+| 公開日 | 2012-12-28 |
+| 最終更新日 | 2014-09-16 |
+| 図書カード | https://www.aozora.gr.jp/cards/001669/card54484.html |
+| 原文テキスト | [cards/001669/files/54484_ruby_48988/54484_ruby_48988.txt](https://github.com/aozorahack/aozorabunko_text/blob/master/cards/001669/files/54484_ruby_48988/54484_ruby_48988.txt) |
+| 底本 | 2011（平成23）年4月30日初版第1刷 |
+| 校正に使用した版 | 2011（平成23）年4月30日初版第1刷 |
+| 入力者 | kompass |
+| 校正者 | 門田裕志 |
+
+## 本文（Markdown）
+
+（本文は構築時に生成されます）
+
+## LaTeX
+
+- [main.tex](main.tex)（縦書き・文庫判。PDF化は Actions の pdf ワークフロー、または手元で `lualatex main.tex`）

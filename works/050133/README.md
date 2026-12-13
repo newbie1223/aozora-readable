@@ -1,0 +1,30 @@
+# 猫八
+
+[岩野泡鳴](../../authors/000137/README.md)（著者）
+
+[トップへ](../../README.md)
+
+| 項目 | 内容 |
+| --- | --- |
+| 作品ID | 050133 |
+| 読み | ねこはち |
+| 初出 | 「大阪毎日新聞」1918（大正7）年9月～10月 |
+| 文字遣い | 新字新仮名 |
+| 分類 | NDC 913 |
+| 著作権 | なし（本文収録） |
+| 公開日 | 2015-06-17 |
+| 最終更新日 | 2015-05-09 |
+| 図書カード | https://www.aozora.gr.jp/cards/000137/card50133.html |
+| 原文テキスト | [cards/000137/files/50133_ruby_56453/50133_ruby_56453.txt](https://github.com/aozorahack/aozorabunko_text/blob/master/cards/000137/files/50133_ruby_56453/50133_ruby_56453.txt) |
+| 底本 | 1969（昭和44）年4月12日 |
+| 校正に使用した版 | 1969（昭和44）年4月12日 |
+| 入力者 | 岡本ゆみ子 |
+| 校正者 | 荒木恵一 |
+
+## 本文（Markdown）
+
+（本文は構築時に生成されます）
+
+## LaTeX
+
+- [main.tex](main.tex)（縦書き・文庫判。PDF化は Actions の pdf ワークフロー、または手元で `lualatex main.tex`）

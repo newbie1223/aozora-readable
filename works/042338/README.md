@@ -1,0 +1,29 @@
+# 盗まれた手紙
+
+[佐々木直次郎](../../authors/000095/README.md)（訳者） / [ポーエドガー・アラン](../../authors/000094/README.md)（著者）
+
+[トップへ](../../README.md)
+
+| 項目 | 内容 |
+| --- | --- |
+| 作品ID | 042338 |
+| 読み | ぬすまれたてがみ |
+| 文字遣い | 新字新仮名 |
+| 分類 | NDC 933 |
+| 著作権 | なし（本文収録） |
+| 公開日 | 2004-05-24 |
+| 最終更新日 | 2014-09-18 |
+| 図書カード | https://www.aozora.gr.jp/cards/000094/card42338.html |
+| 原文テキスト | [cards/000094/files/42338_ruby_15461/42338_ruby_15461.txt](https://github.com/aozorahack/aozorabunko_text/blob/master/cards/000094/files/42338_ruby_15461/42338_ruby_15461.txt) |
+| 底本 | 1986（昭和61）年10月15日59刷 |
+| 校正に使用した版 | 1987（昭和62）年4月5日60刷 |
+| 入力者 | 鈴木厚司 |
+| 校正者 | 小酒井博士 |
+
+## 本文（Markdown）
+
+（本文は構築時に生成されます）
+
+## LaTeX
+
+- [main.tex](main.tex)（縦書き・文庫判。PDF化は Actions の pdf ワークフロー、または手元で `lualatex main.tex`）
