@@ -1,0 +1,35 @@
+% aozora.sty — 青空文庫 LaTeX版の共通スタイル
+% 前提: LuaLaTeX + jlreq クラス（縦書き文庫判がデフォルト）
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{aozora}[2026/12/13 Aozora Bunko common style]
+
+\RequirePackage{pxrubrica}   % \ruby（ルビ）と \kenten（圏点）
+\RequirePackage{graphicx}
+\RequirePackage{hyperref}
+\hypersetup{colorlinks=false,pdfborder={0 0 0}}
+
+% 傍線類（ulem は縦書きと相性が悪い場合があるため下線は簡易実装）
+\newcommand{\aozoraunderline}[1]{\underline{#1}}
+
+% 割注: 小さく括弧書きで組む（厳密な割注組みではない）
+\newcommand{\aozorawarichu}[1]{{\small （#1）}}
+
+% 傍記: 欄外注。縦書きでは marginpar の位置に注意
+\newcommand{\aozoraboki}[1]{\marginpar{\small #1}}
+
+% 横組み: 縦書き中でも横に組む
+\newcommand{\aozorayoko}[1]{\hbox{#1}}
+
+% 外字: 実文字が特定できなかったもの。説明を小さく表示する
+\newcommand{\aozoragaiji}[1]{{\small 〔外字：#1〕}}
+
+% 図版: 画像ファイル自体は収録していないため、キャプションのみ表示する
+\newcommand{\aozorafigure}[1]{%
+  \begin{center}\small 〔図版：#1〕\end{center}}
+
+% 字下げ引用の体裁
+\renewenvironment{quote}
+  {\list{}{\leftmargin=2zw \rightmargin=0zw}\item\relax}
+  {\endlist}
+
+\endinput
