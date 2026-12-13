@@ -355,7 +355,13 @@ def parse_document(text: str) -> Document:
         if _INDENT_END.match(line):
             indent = 0
             continue
-        m = _HEADING_RANGE.match(line)
+        # 字下げ注記が見出しの前に付く形式（例: ［＃１字下げ］［＃大見出し］…）
+        # でも見出しとして認識できるよう、先頭の字下げ注記を取り除く
+        heading_line = line
+        im = _INDENT_LINE.match(heading_line)
+        if im:
+            heading_line = im.group(2).strip()
+        m = _HEADING_RANGE.match(heading_line)
         if m:
             doc.blocks.append(Heading(_HEADING_LEVEL[m.group(1)],
                                       parse_inlines(m.group(2), doc)))

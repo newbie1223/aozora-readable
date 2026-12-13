@@ -52,6 +52,25 @@ class TestParse(unittest.TestCase):
         self.assertIn("第二の見出し",
                       aozora.inlines_plain_text(headings[1].inlines))
 
+    def test_heading_with_indent_prefix(self):
+        # 『古事記物語』(001530) のように字下げ注記が見出し前に付く形式
+        text = (
+            "題名\n著者\n"
+            "-------------------------------------------------------\n"
+            "【テキスト中に現れる記号について】\n"
+            "-------------------------------------------------------\n"
+            "［＃１字下げ］［＃大見出し］天《あめ》の岩屋《いわや》"
+            "［＃大見出し終わり］\n\n"
+            "［＃７字下げ］［＃中見出し］一［＃中見出し終わり］\n\n"
+            "本文である。\n"
+        )
+        doc = aozora.parse_document(text)
+        headings = [b for b in doc.blocks
+                    if isinstance(b, aozora.Heading)]
+        self.assertEqual([h.level for h in headings], [1, 2])
+        self.assertIn("天の岩屋",
+                      aozora.inlines_plain_text(headings[0].inlines))
+
     def test_pagebreak_and_indent(self):
         self.assertTrue(any(isinstance(b, aozora.PageBreak)
                             for b in self.doc.blocks))
