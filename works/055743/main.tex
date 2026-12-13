@@ -1,0 +1,32 @@
+% 三島由紀夫（神西清）作品ID 055743
+% コンパイル: lualatex main.tex （縦書き・文庫判）
+% 横書きにしたい場合は tate を外し、paper=a5 などに変える
+\documentclass[lualatex,tate,paper=a6,fontsize=9pt]{jlreq}
+\usepackage{../../style/aozora}
+\hypersetup{unicode,pdftitle={三島由紀夫},pdfauthor={神西清}}
+
+\title{三島由紀夫}
+\author{神西清}
+\date{}
+
+\begin{document}
+\maketitle
+\tableofcontents
+
+\input{chapters/01}
+\input{chapters/02}
+\input{chapters/03}
+\input{chapters/04}
+
+\chapter*{底本・由来}
+底本：「日本現代文學全集　91　神西清・丸岡明・由起しげ子集」講談社\\
+　　　1966（昭和41）年10月19日発行\\
+初出：「文學界」文藝春秋新社\\
+　　　1952（昭和27）年3月\\
+入力：阿部哲也\\
+校正：sogo\\
+2020年12月30日作成\\
+青空文庫作成ファイル：\\
+このファイルは、インターネットの図書館、青空文庫（https://www.aozora.gr.jp/）で作られました。入力、校正、制作にあたったのは、ボランティアの皆さんです。\\
+
+\end{document}

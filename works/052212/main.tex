@@ -1,0 +1,29 @@
+% 福沢諭吉（高山毅）作品ID 052212
+% コンパイル: lualatex main.tex （縦書き・文庫判）
+% 横書きにしたい場合は tate を外し、paper=a5 などに変える
+\documentclass[lualatex,tate,paper=a6,fontsize=9pt]{jlreq}
+\usepackage{../../style/aozora}
+\hypersetup{unicode,pdftitle={福沢諭吉},pdfauthor={高山毅}}
+
+\title{福沢諭吉}
+\author{高山毅}
+\date{}
+
+\begin{document}
+\maketitle
+\tableofcontents
+
+\input{chapters/01}
+\input{chapters/02}
+
+\chapter*{底本・由来}
+底本：「福沢諭吉」講談社火の鳥伝記文庫、講談社\\
+　　　1981（昭和56）年11月19日第1刷発行\\
+　　　2009（平成21）年2月9日第51刷発行\\
+入力：門田裕志\\
+校正：仙酔ゑびす\\
+2011年11月28日作成\\
+青空文庫作成ファイル：\\
+このファイルは、インターネットの図書館、青空文庫（http://www.aozora.gr.jp/）で作られました。入力、校正、制作にあたったのは、ボランティアの皆さんです。\\
+
+\end{document}
