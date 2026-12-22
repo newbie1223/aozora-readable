@@ -150,6 +150,15 @@ class TestRenderTex(unittest.TestCase):
         self.assertIn(r"\aozoragaiji{", self.tex)
         self.assertIn(r"\aozorafigure{", self.tex)
 
+    def test_ruby_base_gaiji_becomes_mark(self):
+        # ルビ親文字中の外字注記は pxrubrica の Arithmetic overflow を
+        # 避けるため ※ に置き換える（吾輩は猫である 02章の実例）
+        inlines = aozora.parse_inlines(
+            "｜御※［＃「飮のへん＋善」、第4水準2-92-71］《ごぜん》をいただく。")
+        tex = aozora.render_inlines_tex(inlines)
+        self.assertIn(r"\ruby[g]{御※}{ごぜん}", tex)
+        self.assertNotIn("飮のへん", tex)
+
     def test_unknown_note_as_comment(self):
         self.assertIn("% 〔注記：なんらかの特殊な指示〕", self.tex)
 
@@ -277,7 +286,7 @@ class TestGenerate(unittest.TestCase):
             self.assertTrue((work_dir / "01.md").exists())
             self.assertTrue((work_dir / "chapters" / "01.tex").exists())
             main_tex = (work_dir / "main.tex").read_text(encoding="utf-8")
-            self.assertIn(r"\documentclass[lualatex,tate", main_tex)
+            self.assertIn(r"\documentclass[fontsize=9pt,paper=a6]{ltjtbook}", main_tex)
             self.assertIn(r"\input{chapters/01}", main_tex)
             work_page = (work_dir / "README.md").read_text(encoding="utf-8")
             self.assertIn("吾輩は猫である", work_page)

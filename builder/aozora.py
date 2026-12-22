@@ -492,8 +492,13 @@ def render_inlines_tex(inlines: list) -> str:
         if isinstance(node, Text):
             out.append(tex_escape(node.text))
         elif isinstance(node, Ruby):
-            out.append(rf"\ruby[g]{{{tex_escape(node.base)}}}"
-                       rf"{{{tex_escape(node.reading)}}}")
+            # ルビ親文字中の外字注記は長い説明のままだと pxrubrica が
+            # Arithmetic overflow になるため ※ に置き換える（説明は
+            # Markdown 側に残る）
+            base = _GAIJI.sub("※", node.base)
+            reading = _GAIJI.sub("※", node.reading)
+            out.append(rf"\ruby[g]{{{tex_escape(base)}}}"
+                       rf"{{{tex_escape(reading)}}}")
         elif isinstance(node, Styled):
             inner = render_inlines_tex(node.children)
             if node.kind == "kenten":

@@ -11,7 +11,7 @@ builder/
   aozora.py    青空文庫形式テキスト → 中間表現 → Markdown / LaTeX
   catalog.py   公式CSVの読み込みと索引・ページ生成
   sync.py      取得・差分検出・異常ガード・CLI
-style/aozora.sty   LaTeX共通スタイル（jlreq + pxrubrica 前提）
+style/aozora.sty   LaTeX共通スタイル（ltjtbook + pxrubrica 前提）
 workflows/         GitHub Actions テンプレート（.github/workflows へ手で配置）
 tests/             fixture による自動テスト
 ```
@@ -79,7 +79,7 @@ python -m builder.sync update --root . --csv list_person_all_extended_utf8.csv \
 - `bootstrap.yml`: 手動実行。全件構築してコミット。まず `limit=100` で試すのがおすすめ
 - `update.yml`: 週1回（月曜06:23 JST）差分更新＋手動実行
 - `pdf.yml`: 作品IDを入力して LuaLaTeX でPDF生成し、artifact で受け取る。
-  TeX Live（jlreq、pxrubrica、luatexja、haranoaji フォント等）を apt で入れます
+  TeX Live（ltjtbook、pxrubrica、luatexja、haranoaji フォント等）を apt で入れます
 
 ## PDFを手元で作る場合
 
@@ -89,7 +89,7 @@ lualatex main.tex
 lualatex main.tex   # 目次のために2回
 ```
 
-前提: LuaLaTeX + jlreq + pxrubrica（TeX Live の texlive-lang-japanese 等）。
+前提: LuaLaTeX + ltjtbook + pxrubrica（TeX Live の texlive-lang-japanese 等）。
 横書きにしたい場合は `main.tex` の `tate` を外して `paper=a5` などに変えてください。
 
 ## テスト

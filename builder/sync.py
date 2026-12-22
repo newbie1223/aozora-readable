@@ -83,8 +83,10 @@ def render_main_tex(work: Work, author_names: str, chapter_files: list[str],
     author = aozora.tex_escape(author_names)
     return rf"""% {work.title}（{author_names}）作品ID {work.work_id}
 % コンパイル: lualatex main.tex （縦書き・文庫判）
-% 横書きにしたい場合は tate を外し、paper=a5 などに変える
-\documentclass[lualatex,tate,paper=a6,fontsize=9pt]{{jlreq}}
+% 横書きにしたい場合は ltjtbook を ltjsbook にし、paper=a5 などに変える
+% jlreq は apt の TeX Live 2023（LaTeX 2023-11）では \PushPostHook 未定義で
+% コンパイルできないため、luatexja の ltjtbook を使う
+\documentclass[fontsize=9pt,paper=a6]{{ltjtbook}}
 \usepackage{{../../style/aozora}}
 \hypersetup{{unicode,pdftitle={{{title}}},pdfauthor={{{author}}}}}
 

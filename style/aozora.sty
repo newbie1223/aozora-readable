@@ -1,5 +1,5 @@
 % aozora.sty — 青空文庫 LaTeX版の共通スタイル
-% 前提: LuaLaTeX + jlreq クラス（縦書き文庫判がデフォルト）
+% 前提: LuaLaTeX + ltjtbook クラス（縦書き文庫判がデフォルト）
 \NeedsTeXFormat{LaTeX2e}
 \ProvidesPackage{aozora}[2026/12/13 Aozora Bunko common style]
 
@@ -21,7 +21,10 @@
 \newcommand{\aozorayoko}[1]{\hbox{#1}}
 
 % 外字: 実文字が特定できなかったもの。説明を小さく表示する
-\newcommand{\aozoragaiji}[1]{{\small 〔外字：#1〕}}
+% 説明文をそのまま組むと圏点・ルビの中で pxrubrica が
+% Arithmetic overflow になるため、PDF上は ※ のみ表示する
+% （説明は .tex ソースと Markdown 側に残る）
+\newcommand{\aozoragaiji}[1]{※}
 
 % 図版: 画像ファイル自体は収録していないため、キャプションのみ表示する
 \newcommand{\aozorafigure}[1]{%
@@ -29,7 +32,7 @@
 
 % 字下げ引用の体裁
 \renewenvironment{quote}
-  {\list{}{\leftmargin=2zw \rightmargin=0zw}\item\relax}
+  {\list{}{\leftmargin=2\zw \rightmargin=0pt}\item\relax}
   {\endlist}
 
 \endinput
