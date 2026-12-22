@@ -43,7 +43,7 @@ jobs:
         working-directory: works/${{ inputs.work_id }}
         run: |
           if [ "${{ inputs.orientation }}" = "yoko" ]; then
-            sed -i 's/,tate,/,/; s/paper=a6/paper=a5/' main.tex
+            sed -i 's/ltjtbook/ltjsbook/; s/paper=a6/paper=a5/' main.tex
           fi
           lualatex -interaction=nonstopmode -halt-on-error main.tex
           lualatex -interaction=nonstopmode -halt-on-error main.tex
