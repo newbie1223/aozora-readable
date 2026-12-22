@@ -26,3 +26,10 @@
 ## LaTeX
 
 - [main.tex](main.tex)（縦書き・文庫判。PDF化は Actions の pdf ワークフロー、または手元で `lualatex main.tex`）
+
+## 底本・由来
+
+- 底本の親本：萩原朔太郎全集（筑摩書房、1976年発行）
+- テキスト入力：ryoko masuda
+- テキスト校正：浜野　智
+- 青空文庫公開：1999年１月
